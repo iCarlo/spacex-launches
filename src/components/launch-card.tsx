@@ -82,6 +82,9 @@ export function LaunchCard({ launch }: LaunchCardProps) {
 
               {/* Details */}
               <div className="flex min-w-0 flex-1 flex-col justify-between">
+                <h4 className="text-sm font-semibold sm:text-base">
+                  {launch.mission_name}
+                </h4>
                 <p className="text-xs text-muted-foreground sm:text-sm">
                   Flight #{launch.flight_number} &middot;{" "}
                   {launch.rocket.rocket_name}
@@ -119,7 +122,7 @@ export function LaunchCard({ launch }: LaunchCardProps) {
                 </div>
 
                 {launch.details && (
-                  <p className="mt-2 text-xs text-muted-foreground line-clamp-2">
+                  <p className="mt-2 text-xs text-muted-foreground">
                     {launch.details}
                   </p>
                 )}
